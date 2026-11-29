@@ -1,0 +1,21 @@
+
+LABORATORIO 4 - PROGRAMACIÓN ORIENTADA A OBJETOS Y ESTRUCTURAS DE DATOS
+Grupo 4
+
+Repositorio en GitHub:
+https://github.com/Daniel00503/Laboratorio4AlumnosExcel
+
+Tablero de seguimiento (GitHub Projects):
+https://github.com/users/Daniel00503/projects/1/views/1
+
+Evidencias de ejecución:
+Carpeta "Evidencias_Laboratorio4" (capturas de pantalla).
+
+Integrantes:
+- Daniel Alexander Alvarenga Hernández (Daniel00503) - Líder
+- Jaime Rolando Hernández Díaz (JaimeH100)
+- Néstor Isai Chinchilla Mejía (NestorGH-0)
+- Harry David Herrera Valladares (211hqx / 211hqxx)
+
+Nota: Harry Herrera aparece con dos usuarios en los commits porque usó dos
+correos distintos ambos corresponden al mismo integrante.
